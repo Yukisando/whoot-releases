@@ -1,0 +1,12 @@
+{
+  "build": 13,
+  "version": "1.0.0",
+  "sha256": "c2108895d63bf52a73b0858f6550714872085499e8010fac8df7248300bb4aa8",
+  "size": 111505491,
+  "notes": "Result: face crops on top instead of the photo; voice sheet shows each dubbed actor's portrait (tap: big) and opens IMDb on the character; \"Vu dans\" shows the role and opens it on IMDb",
+  "commit": "ba1fddb",
+  "parts": [
+    "whoot.apk.part00",
+    "whoot.apk.part01"
+  ]
+}
