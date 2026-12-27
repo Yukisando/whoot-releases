@@ -1,0 +1,12 @@
+{
+  "build": 15,
+  "version": "1.0.0",
+  "sha256": "ad82efdfd7ec699e7969a8f3880f08e2422f71c249be6b1bdcfc85e92e22df35",
+  "size": 111505599,
+  "notes": "Best guesses and dubbed actors open their page; the app reopens after an update on older Androids",
+  "commit": "b2ae616",
+  "parts": [
+    "whoot.apk.part00",
+    "whoot.apk.part01"
+  ]
+}
